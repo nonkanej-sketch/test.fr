@@ -1,0 +1,136 @@
+body{
+    margin: 0;
+}
+a{
+    color: rgb(180, 180, 180);
+    text-decoration: none;
+    padding: 0 20px;
+}
+a:hover{
+    color: black;
+    text-decoration: underline;
+    transform: scale(1.3);
+    transition: transform 0.3s;
+}
+.header{
+    background-color: white;
+    width: 100%;
+    height: 60px;
+    display: flex;
+}
+.lien{
+    width: 75%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.reseau{
+    width: 35%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+.reseau a{
+    padding: 0 10px;
+    opacity: 0.5;
+}
+.reseau a:hover{
+    opacity: 1;
+}
+.fond{
+    height: 428px;
+    width: auto;
+    background-image: url(image/femelle-europeenne-avec-chapeau-de-cowboy-debout-sur-un-rocher-et-regardant-le-coucher-du-soleil.jpg) ;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-wrap: wrap;
+    animation: vision 5s;
+}   
+.grand-p{
+    display: flex ;
+}
+.paragraphe{
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.paragraphe p{
+    max-width: 600px;
+}
+.sidebar{
+    width: 15%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    background-color: rgb(238, 236, 236);   
+}
+.categorie2{
+    padding: 120px 0;
+    font-size: small;
+}
+.categorie1{
+    font-size: small;
+}
+.gras{
+    font-size: x-large;
+}
+.titre{
+    font-size:x-large;
+}
+.raton{
+    float: left;
+    margin-right: 20px;
+}
+
+.categorie2 li{
+    color: rgb(139, 139, 139);
+    padding: 8px 0;
+    list-style-type: none;
+}
+.categorie1 li{
+  color: rgb(139, 139, 139);
+  padding: 8px 0;
+  list-style-type: none;
+}
+.raton:hover{
+    transform: scale(0.9) rotate(10deg);
+}
+.raton{
+    transition: transform cubic-bezier(0.11, 0.68, 1, 1) .3s;
+     animation: vision 4.2s;
+}
+@keyframes vision{
+    from{
+        transform: translatex(200px);
+        opacity: 0;
+    }
+    to{
+        transform: translatecx(0);
+        opacity: 1;
+    }
+}
+@media screen and (max-width:950px){
+    .grand-p{
+        display: block;
+    }
+    .paragraphe{
+        width: 100%;
+    }
+    .sidebar{
+        width: 100%;
+    }
+}
+@media screen and (max-width:750px) {
+    .grand-p{
+        padding: 20px;
+    }
+    .raton{
+        width: 100%;
+    }
+}
